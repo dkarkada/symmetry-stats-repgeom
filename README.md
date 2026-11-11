@@ -4,6 +4,14 @@ This repository contains the experiments for the paper ["Symmetries in language 
 
 Authors: Dhruva Karkada, Daniel Korchinski, Andres Nava, Matthieu Wyart, Yasaman Bahri.
 
+## Errata
+
+Figure 10 in the paper is mislabeled: the axes labeled "PCA axis 3" are actually both showing PCA axis 4. I thank Kasia Lyczek for finding this error. The corrected figure should instead look like this:
+
+<p align="center">
+  <img src="errata/fig10-corrected.png" alt="fig10-corrected" width="200">
+</p>
+
 ## Data Preparation
 
 - [prepare_enwiki.py](prepare_enwiki.py) - Downloads and preprocesses Wikipedia text, builds vocabulary, and creates a tokenized corpus
